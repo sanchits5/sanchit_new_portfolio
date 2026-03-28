@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanchit's Portfolio</title>
+    <link rel="stylesheet" href="/src/index.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-[#050505] text-white selection:bg-blue-500/30 overflow-x-hidden">
+    <!-- 3D Background -->
+    <canvas id="bg-canvas" class="fixed inset-0 z-0 pointer-events-none"></canvas>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 transition-all duration-500 px-6 py-4 bg-transparent">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="#" class="flex items-center gap-3 hover:opacity-80 transition-opacity">
+                <img src="/src/logo.png" alt="Sanchit Logo" class="w-10 h-10 rounded-lg shadow-lg hover:shadow-blue-500/50 transition-all">
+                <span class="hidden sm:block text-2xl font-black tracking-tighter text-white">SANCHIT SHIGVAN</span>
+            </a>
+
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#about" class="text-sm font-medium hover:text-blue-400 transition-colors">About</a>
+                <a href="#experience" class="text-sm font-medium hover:text-blue-400 transition-colors">Experience</a>
+                <a href="#education" class="text-sm font-medium hover:text-blue-400 transition-colors">Education</a>
+                <a href="#projects" class="text-sm font-medium hover:text-blue-400 transition-colors">Projects</a>
+                <a href="#contact"
+                    class="px-5 py-2 bg-white text-black rounded-full text-sm font-bold hover:bg-blue-500 hover:text-white transition-all">Hire
+                    Me</a>
+            </div>
+
+            <button id="menu-btn" class="md:hidden p-2 hover:bg-white/10 rounded-lg transition-colors">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu"
+        class="fixed inset-0 z-[60] bg-black/95 backdrop-blur-2xl transition-transform duration-500 translate-x-full md:hidden">
+        <div class="flex flex-col h-full p-8">
+            <div class="flex justify-between items-center mb-12">
+                <div class="flex items-center gap-3">
+                    <img src="/src/logo.png" alt="Sanchit Logo" class="w-8 h-8 rounded-lg">
+                    <span class="text-2xl font-black tracking-tighter">SANCHIT SHIGVAN</span>
+                </div>
+                <button id="close-btn" class="p-2 hover:bg-white/10 rounded-lg transition-colors">
+                    <i data-lucide="x"></i>
+                </button>
+            </div>
+            <div class="flex flex-col gap-8">
+                <a href="#about" class="text-4xl font-black hover:text-blue-500 transition-colors">ABOUT</a>
+                <a href="#experience" class="text-4xl font-black hover:text-blue-500 transition-colors">EXPERIENCE</a>
+                <a href="#education" class="text-4xl font-black hover:text-blue-500 transition-colors">EDUCATION</a>
+                <a href="#projects" class="text-4xl font-black hover:text-blue-500 transition-colors">PROJECTS</a>
+                <a href="#contact" class="text-4xl font-black hover:text-blue-500 transition-colors">CONTACT</a>
+            </div>
+        </div>
+    </div>
+
+    <main class="relative z-10">
+        <!-- Hero Section -->
+        <section class="min-h-screen flex flex-col items-center justify-center px-6 relative overflow-hidden">
+            <div class="max-w-7xl mx-auto text-center">
+               
+                <div class="overflow-hidden mb-8">
+                        <h2
+                            class="section-header text-6xl md:text-8xl font-black tracking-tighter uppercase leading-none">
+                            JAVA <br /><span class="text-blue-600">WEB APPLICATION DEVELOPER</span>
+                        </h2>
+                    </div>
+                <p
+                    class="hero-subtitle max-w-2xl mx-auto text-lg md:text-xl text-gray-400 font-medium leading-relaxed mb-12">
+                    Specialized in Java, Spring Boot, Microservices, and REST/SOAP services. Creating scalable,
+                    high-performance backend solutions for enterprise applications.
+                </p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <a href="#projects"
+                        class="magnetic-btn px-8 py-4 bg-white text-black rounded-full font-bold hover:bg-blue-600 hover:text-white transition-all flex items-center gap-2">
+                        View Projects <i data-lucide="chevron-down" class="w-4 h-4"></i>
+                    </a>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-32 px-6 relative">
+            <div class="max-w-4xl mx-auto">
+                <div class="parallax-up text-center">
+                    <div class="overflow-hidden mb-8">
+                        <h2
+                            class="section-header text-6xl md:text-8xl font-black tracking-tighter uppercase leading-none">
+                            PROFESSIONAL<br /><span class="text-blue-600">SUMMARY</span>
+                        </h2>
+                    </div>
+                    <p class="text-lg md:text-xl text-gray-400 leading-relaxed mb-12">
+                        Strategic Backend Engineer with 6 years of experience (1 year in Tech
+                        Leadership) specializing in the BFSI domain.
+                        Expert in designing and delivering scalable, high-performance
+                        enterprise-grade APIs and backend systems primarily in Java 8/17,
+                        Spring Boot, Microservices, and REST/SOAP architectures.
+                        Proven track record of mentoring teams, optimizing legacy systems, and
+                        delivering high-performance APIs through modern CI/CD and cloudnative practices.
+                        Recently Google AI Professional Certified from Grow with Google,
+                        focused on bridging the gap between robust enterprise backends and
+                        Generative AI integration.
+                    </p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-2xl mx-auto">
+                        <div class="flex flex-col items-center">
+                            <div class="text-4xl font-black text-white mb-2">5.11</div>
+                            <div class="text-sm text-gray-500 uppercase tracking-widest font-bold">Years of Experience as Backend Developer
+                            </div>
+                        </div>
+                        <div class="flex flex-col items-center">
+                            <div class="text-4xl font-black text-white mb-2">60+</div>
+                            <div class="text-sm text-gray-500 uppercase tracking-widest font-bold">REST APIs Delivered using JAX-RS & Spring Boot
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Certificates -->
+                    <div class="mt-16 pt-16 border-t border-white/10">
+                         <div class="overflow-hidden mb-8">
+                        <h2
+                            class="section-header text-6xl md:text-8xl font-black tracking-tighter uppercase leading-none">
+                            PROFESSIONAL<br /><span class="text-blue-600">CERTIFICATE</span>
+                        </h2>
+                    </div>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+                            <a href="https://www.credly.com/badges/35914624-c958-4266-b934-5b47c2066820/public_url" target="_blank"
+                                class="certificate-card group p-6 bg-white/5 border border-white/10 rounded-2xl backdrop-blur-xl hover:border-blue-500/50 transition-all hover:bg-white/10">
+                                <div class="flex items-start justify-between mb-4">
+                                    <i data-lucide="award"
+                                        class="w-8 h-8 text-blue-500 group-hover:scale-110 transition-transform"></i>
+                                    <i data-lucide="external-link"
+                                        class="w-5 h-5 text-gray-500 group-hover:text-blue-400 transition-colors"></i>
+                                </div>
+                                <h4 class="text-lg font-bold mb-2">Google AI Professional</h4>
+                                <p class="text-sm text-gray-400 mb-2">Grow with Google / Coursera</p>
+                                <p class="text-xs text-gray-500">Completed: March 2026</p>
+                            </a>
+
+                            <a href="https://www.credly.com/users/sanchit-shigvan/badges#credly" target="_blank"
+                                class="certificate-card group p-6 bg-white/5 border border-white/10 rounded-2xl backdrop-blur-xl hover:border-blue-500/50 transition-all hover:bg-white/10">
+                                <div class="flex items-start justify-between mb-4">
+                                    <i data-lucide="award"
+                                        class="w-8 h-8 text-blue-500 group-hover:scale-110 transition-transform"></i>
+                                    <i data-lucide="external-link"
+                                        class="w-5 h-5 text-gray-500 group-hover:text-blue-400 transition-colors"></i>
+                                </div>
+                                <h4 class="text-lg font-bold mb-2">MongoDB Skills</h4>
+                                <p class="text-sm text-gray-400 mb-2">MongoDB University</p>
+                                <p class="text-xs text-gray-500">Professional Certification</p>
+                            </a>
+
+                            <div
+                                class="certificate-card group p-6 bg-white/5 border border-white/10 rounded-2xl backdrop-blur-xl hover:border-blue-500/50 transition-all hover:bg-white/10">
+                                <div class="flex items-start justify-between mb-4">
+                                    <i data-lucide="award"
+                                        class="w-8 h-8 text-blue-500 group-hover:scale-110 transition-transform"></i>
+                                </div>
+                                <h4 class="text-lg font-bold mb-2">JUnit5 Unit Testing</h4>
+                                <p class="text-sm text-gray-400 mb-2">Udemy</p>
+                                <p class="text-xs text-gray-500">UC-efd0c07e-d246-4fd5-971e-9cb86cbfe9eb</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-32 px-6 relative">
+            <div class="max-w-7xl mx-auto">
+                <div class="mb-16">
+                    <h2 class="section-header text-6xl md:text-8xl font-black tracking-tighter uppercase leading-none mb-4 text-center">
+                        Technical<br /><span class="text-blue-600">Arsenal.</span>
+                    </h2>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3 md:gap-4">
+                    <div class="skill-tag">Core Java 8/17</div>
+                    <div class="skill-tag">Agile</div>
+                    <div class="skill-tag">REST API</div>
+                    <div class="skill-tag">Hibernate</div>
+                    <div class="skill-tag">Microservices</div>
+                    <div class="skill-tag">SOAP</div>
+                    <div class="skill-tag">JAX-RS</div>
+                    <div class="skill-tag">JAX-WS</div>
+                    <div class="skill-tag">JBoss EAP</div>
+                    <div class="skill-tag">Jenkins</div>
+                    <div class="skill-tag">Git</div>
+                    <div class="skill-tag">Tortoise Git</div>
+                    <div class="skill-tag">GitLab</div>
+                    <div class="skill-tag">GitHub</div>
+                    <div class="skill-tag">WebLogic</div>
+                    <div class="skill-tag">WebSphere</div>
+                    <div class="skill-tag">Apache Tomcat</div>
+                    <div class="skill-tag">Sprint Planning</div>
+                    <div class="skill-tag">Spring Framework</div>
+                    <div class="skill-tag">Spring Boot</div>
+                    <div class="skill-tag">Spring Batch</div>
+                    <div class="skill-tag">Spring Security</div>
+                    <div class="skill-tag">JWT</div>
+                    <div class="skill-tag">Oracle 19c</div>
+                    <div class="skill-tag">MySQL</div>
+                    <div class="skill-tag">MongoDB</div>
+                    <div class="skill-tag">Kafka</div>
+                    <div class="skill-tag">Redis/EH-Cache</div>
+                    <div class="skill-tag">IBM-MQ</div>
+                    <div class="skill-tag">Docker</div>
+                    <div class="skill-tag">OpenAPI</div>
+                    <div class="skill-tag">Swagger</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="py-32 px-6 bg-white/5 backdrop-blur-3xl">
+            <div class="max-w-7xl mx-auto">
+                <div class="mb-20">
+                    <h2
+                        class="section-header text-6xl md:text-8xl font-black tracking-tighter uppercase leading-none mb-4 text-center">
+                        Career<br /><span class="text-blue-600">Path.</span>
+                    </h2>
+                </div>
+
+                <div class="space-y-12">
+                    <div
+                        class="experience-item group relative pl-8 border-l-2 border-white/10 hover:border-blue-500 transition-colors">
+                        <div
+                            class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-white/10 group-hover:bg-blue-500 transition-colors">
+                        </div>
+                        <div class="flex flex-wrap justify-between items-start gap-4 mb-4">
+                            <div>
+                                <h3 class="text-2xl font-bold text-white group-hover:text-blue-400 transition-colors">
+                                    Senior Software Engineer</h3>
+                                <p class="text-gray-400 font-medium">LTM (Ltimindtree)</p>
+                            </div>
+                            <span
+                                class="px-4 py-1 bg-white/5 border border-white/10 rounded-full text-xs font-bold uppercase tracking-widest">Dec
+                                2025 - Present</span>
+                        </div>
+                        <p class="text-gray-500 text-sm mb-2">Mumbai, India</p>
+                    </div>
+
+                    <div
+                        class="experience-item group relative pl-8 border-l-2 border-white/10 hover:border-blue-500 transition-colors">
+                        <div
+                            class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-white/10 group-hover:bg-blue-500 transition-colors">
+                        </div>
+                        <div class="flex flex-wrap justify-between items-start gap-4 mb-4">
+                            <div>
+                                <h3 class="text-2xl font-bold text-white group-hover:text-blue-400 transition-colors">
+                                    Senior Software Engineer</h3>
+                                <p class="text-gray-400 font-medium">Clover Infotech</p>
+                            </div>
+                            <span
+                                class="px-4 py-1 bg-white/5 border border-white/10 rounded-full text-xs font-bold uppercase tracking-widest">Jan
+                                2025 - Nov 2025</span>
+                        </div>
+                        <p class="text-gray-500 text-sm mb-4">Mumbai, India</p>
+                        <ul class="text-gray-400 space-y-2 mb-4 text-sm">
+                            <li class="flex gap-3">
+                                <span class="text-blue-500 mt-1">•</span>
+                                <span>Led a team of 6 developers, managing task allocation, progress tracking, and delivery timelines.</span>
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-blue-500 mt-1">•</span>
+                                <span>Designed and developed secure, scalable REST APIs using Spring Boot.</span>
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-blue-500 mt-1">•</span>
+                                <span>Built frontend UI components using HTML, CSS, and JavaScript integrated with Oracle Web Content Management.</span>
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-blue-500 mt-1">•</span>
+                                <span>Developed an automated bulk data upload system ingesting Excel files directly into the database, eliminating a legacy process and improving data upload performance by over 98%.</span>
+                            </li>
+                        </ul>
+                        <p class="text-xs text-gray-500">
+                            <strong>Technologies:</strong> Core Java, Java 8/17, Spring Boot REST APIs, Spring Security, WebLogic, Git, GitLab, JWT, HTML/CSS/JS, Jira.
+                        </p>
+                    </div>
+
+                    <div
+                        class="experience-item group relative pl-8 border-l-2 border-white/10 hover:border-blue-500 transition-colors">
+                        <div
+                            class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-white/10 group-hover:bg-blue-500 transition-colors">
+                        </div>
+                        <div class="flex flex-wrap justify-between items-start gap-4 mb-4">
+                            <div>
+                                <h3 class="text-2xl font-bold text-white group-hover:text-blue-400 transition-colors">
+                                    System Engineer</h3>
+                                <p class="text-gray-400 font-medium">Tata Consultancy Services (TCS)</p>
+                            </div>
+                            <span
+                                class="px-4 py-1 bg-white/5 border border-white/10 rounded-full text-xs font-bold uppercase tracking-widest">Aug
+                                2019 - Jun 2024</span>
+                        </div>
+                        <p class="text-gray-500 text-sm mb-4">Thane, India</p>
+                        <ul class="text-gray-400 space-y-2 mb-4 text-sm">
+                            <li class="flex gap-3">
+                                <span class="text-blue-500 mt-1">•</span>
+                                <span>Engineered and delivered over 60 REST and Spring Boot APIs integrating with TCS BaNCS Core Banking System, significantly improving real-time data exchange.</span>
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-blue-500 mt-1">•</span>
+                                <span>Designed and implemented SOAP/REST services, utilized OpenAPI (Swagger) for documentation, managed deployment on JBoss and Tomcat servers.</span>
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-blue-500 mt-1">•</span>
+                                <span>Applied CI/CD best practices automating pipelines, mentored 4 junior developers, and resolved critical production issues.</span>
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-blue-500 mt-1">•</span>
+                                <span>Served as SPOC for Service Integrator (SI) application, leading sprint planning and technical guidance.</span>
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-blue-500 mt-1">•</span>
+                                <span>Developed business logic to process large-scale bulk input files (XLS, CSV, TXT) with detailed audit tracking.</span>
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-blue-500 mt-1">•</span>
+                                <span>Built IBM MQ-driven asynchronous messaging interfaces to enhance integration stability.</span>
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-blue-500 mt-1">•</span>
+                                <span>Created complex report generation modules using Spring Batch and Hibernate, optimizing Oracle database queries for performance.</span>
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-blue-500 mt-1">•</span>
+                                <span>Developed a standalone Java JAR utility for automating US address formatting, enforcing compliance and enabling easy integration.</span>
+                            </li>
+                        </ul>
+                        <p class="text-xs text-gray-500">
+                            <strong>Technologies:</strong> Core Java, Java 8/11/17, REST/SOAP (JAX-RS/JAX-WS), JSON, XML, Spring Boot, Microservices, Docker, IBM MQ, Spring Batch, Hibernate, Oracle 19c, JBoss, WebLogic, WebSphere, Jenkins, Git, Tortoise-Git.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="py-32 px-6 relative">
+            <div class="max-w-7xl mx-auto">
+                <div class="mb-20">
+                    <h2 class="section-header text-6xl md:text-8xl font-black tracking-tighter uppercase leading-none mb-4 text-center">
+                        Education<br /><span class="text-blue-600">Background.</span>
+                    </h2>
+                </div>
+
+                <div class="space-y-12">
+                    <div class="education-item group relative pl-8 border-l-2 border-white/10 hover:border-blue-500 transition-colors">
+                        <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-white/10 group-hover:bg-blue-500 transition-colors"></div>
+                        <div class="flex flex-wrap justify-between items-start gap-4 mb-4">
+                            <div>
+                                <h3 class="text-2xl font-bold text-white group-hover:text-blue-400 transition-colors">
+                                    Bachelor of Computer Science (Bsc CS)</h3>
+                                <p class="text-gray-400 font-medium">Computer Science</p>
+                                <p class="text-gray-500 text-sm">University of Mumbai, Mumbai</p>
+                            </div>
+                            <span class="px-4 py-1 bg-white/5 border border-white/10 rounded-full text-xs font-bold uppercase tracking-widest">2019</span>
+                        </div>
+                        <p class="text-gray-400 text-sm">
+                            Focused on software development, data structures, algorithms, and enterprise application design.
+                        </p>
+                    </div>
+
+                    <div class="education-item group relative pl-8 border-l-2 border-white/10 hover:border-blue-500 transition-colors">
+                        <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-white/10 group-hover:bg-blue-500 transition-colors"></div>
+                        <div class="flex flex-wrap justify-between items-start gap-4 mb-4">
+                            <div>
+                                <h3 class="text-2xl font-bold text-white group-hover:text-blue-400 transition-colors">
+                                    Higher Secondary Certificate (HSC)</h3>
+                                <p class="text-gray-400 font-medium">Science Stream</p>
+                                <p class="text-gray-500 text-sm">Maharashtra State Board</p>
+                            </div>
+                            <span class="px-4 py-1 bg-white/5 border border-white/10 rounded-full text-xs font-bold uppercase tracking-widest">2016</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume Section -->
+        <section id="resume" class="py-32 px-6 bg-white/5 backdrop-blur-3xl relative">
+            <div class="max-w-7xl mx-auto text-center">
+                <div class="mb-16">
+                    <h2 class="section-header text-6xl md:text-8xl font-black tracking-tighter uppercase leading-none mb-8 text-center">
+                        Download<br /><span class="text-blue-600">Resume.</span>
+                    </h2>
+                    <p class="max-w-2xl mx-auto text-lg text-gray-400 mb-12">
+                        Get my comprehensive resume to learn more about my technical expertise, experience, and achievements.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-2xl mx-auto">
+                    <a href="src/SanchitShigvanResume2026.pdf" download class="resume-card group p-8 bg-white/5 border border-white/10 rounded-2xl backdrop-blur-xl hover:border-blue-500/50 transition-all hover:bg-white/10 flex flex-col items-center justify-center gap-4">
+                        <div class="w-16 h-16 bg-blue-600/20 rounded-2xl flex items-center justify-center group-hover:bg-blue-600/40 transition-colors">
+                            <svg class="w-8 h-8 text-blue-400" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M18,20H6V4H13V9H18V20Z"/>
+                                <text x="7" y="17" font-size="8" font-weight="bold" fill="currentColor">PDF</text>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-black text-white mb-2">PDF Resume</h3>
+                            <p class="text-sm text-gray-400">Full resume in PDF format</p>
+                        </div>
+                        <div class="w-full h-0.5 bg-gradient-to-r from-transparent via-blue-500/50 to-transparent mt-4"></div>
+                        <span class="text-xs text-gray-500 uppercase tracking-widest font-bold">Download</span>
+                    </a>
+
+                    <a href="src/SanchitShigvanResume2026.docx" download class="resume-card group p-8 bg-white/5 border border-white/10 rounded-2xl backdrop-blur-xl hover:border-blue-500/50 transition-all hover:bg-white/10 flex flex-col items-center justify-center gap-4">
+                        <div class="w-16 h-16 bg-blue-600/20 rounded-2xl flex items-center justify-center group-hover:bg-blue-600/40 transition-colors">
+                            <svg class="w-8 h-8 text-blue-400" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M18,20H6V4H13V9H18V20Z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-black text-white mb-2">DOC Resume</h3>
+                            <p class="text-sm text-gray-400">Full resume in Word format</p>
+                        </div>
+                        <div class="w-full h-0.5 bg-gradient-to-r from-transparent via-blue-500/50 to-transparent mt-4"></div>
+                        <span class="text-xs text-gray-500 uppercase tracking-widest font-bold">Download</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-32 px-6 relative">
+            <div class="w-full max-w-7xl mx-auto">
+                <div class="mb-20">
+                    <h2 class="section-header text-6xl md:text-8xl font-black tracking-tighter uppercase leading-none mb-6 text-center">
+                        Featured<br /><span class="text-blue-600">Work.</span>
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 overflow-visible">
+                    <!-- Project 1 -->
+                    <div class="project-card group p-8 bg-white/5 border border-white/10 rounded-[2rem] backdrop-blur-xl hover:bg-white/10 hover:border-blue-500/50 transition-all duration-300 flex flex-col h-full">
+                        <div class="w-12 h-12 bg-blue-600 rounded-2xl flex items-center justify-center mb-8 group-hover:scale-110 transition-transform flex-shrink-0">
+                            <i data-lucide="cloud" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">Weather App</h3>
+                        <p class="text-sm text-gray-400 mb-6 leading-relaxed flex-grow">
+                            Developed WeatherApp to check weather conditions, temperature, humidity, wind speed, and other relevant weather data for any specified location.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mt-auto">
+                            <span class="px-3 py-1 bg-white/5 rounded-full text-[10px] font-bold uppercase tracking-widest text-gray-400">Core Java</span>
+                            <span class="px-3 py-1 bg-white/5 rounded-full text-[10px] font-bold uppercase tracking-widest text-gray-400">Spring Boot</span>
+                            <span class="px-3 py-1 bg-white/5 rounded-full text-[10px] font-bold uppercase tracking-widest text-gray-400">REST API</span>
+                            <span class="px-3 py-1 bg-white/5 rounded-full text-[10px] font-bold uppercase tracking-widest text-gray-400">OpenWeather</span>
+                            <span class="px-3 py-1 bg-white/5 rounded-full text-[10px] font-bold uppercase tracking-widest text-gray-400">HTML/CSS/JS</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card group p-8 bg-white/5 border border-white/10 rounded-[2rem] backdrop-blur-xl hover:bg-white/10 hover:border-blue-500/50 transition-all duration-300 flex flex-col h-full">
+                        <div class="w-12 h-12 bg-blue-600 rounded-2xl flex items-center justify-center mb-8 group-hover:scale-110 transition-transform flex-shrink-0">
+                            <i data-lucide="lock" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">User Registration Module</h3>
+                        <p class="text-sm text-gray-400 mb-6 leading-relaxed flex-grow">
+                            Secure user registration and login system built with Spring Boot. Provides REST APIs for user management, implements Spring Security with JWT authentication, and email verification using Java Mail Sender.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mt-auto">
+                            <span class="px-3 py-1 bg-white/5 rounded-full text-[10px] font-bold uppercase tracking-widest text-gray-400">Spring Boot</span>
+                            <span class="px-3 py-1 bg-white/5 rounded-full text-[10px] font-bold uppercase tracking-widest text-gray-400">JWT</span>
+                            <span class="px-3 py-1 bg-white/5 rounded-full text-[10px] font-bold uppercase tracking-widest text-gray-400">MySQL</span>
+                            <span class="px-3 py-1 bg-white/5 rounded-full text-[10px] font-bold uppercase tracking-widest text-gray-400">Spring Security</span>
+                            <span class="px-3 py-1 bg-white/5 rounded-full text-[10px] font-bold uppercase tracking-widest text-gray-400">Thymeleaf</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card group p-8 bg-white/5 border border-white/10 rounded-[2rem] backdrop-blur-xl hover:bg-white/10 hover:border-blue-500/50 transition-all duration-300 flex flex-col h-full">
+                        <div class="w-12 h-12 bg-blue-600 rounded-2xl flex items-center justify-center mb-8 group-hover:scale-110 transition-transform flex-shrink-0">
+                            <i data-lucide="sparkles" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">AppX - Generative AI</h3>
+                        <p class="text-sm text-gray-400 mb-6 leading-relaxed flex-grow">
+                            Secure and interactive generative AI web application built with Java and Spring Boot. Integrates Google Gemini API for AI-generated responses with Spring Security JWT authentication and MySQL persistence.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mt-auto">
+                            <span class="px-3 py-1 bg-white/5 rounded-full text-[10px] font-bold uppercase tracking-widest text-gray-400">Spring Boot</span>
+                            <span class="px-3 py-1 bg-white/5 rounded-full text-[10px] font-bold uppercase tracking-widest text-gray-400">Gemini API</span>
+                            <span class="px-3 py-1 bg-white/5 rounded-full text-[10px] font-bold uppercase tracking-widest text-gray-400">JWT</span>
+                            <span class="px-3 py-1 bg-white/5 rounded-full text-[10px] font-bold uppercase tracking-widest text-gray-400">MySQL</span>
+                            <span class="px-3 py-1 bg-white/5 rounded-full text-[10px] font-bold uppercase tracking-widest text-gray-400">Thymeleaf</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-32 px-6 relative overflow-hidden">
+            <div class="max-w-7xl mx-auto text-center">
+                <h2
+                    class="section-header text-7xl md:text-[10vw] font-black tracking-tighter uppercase leading-[0.85] mb-12 text-center">
+                    Let's Build<br /><span class="text-blue-600">Together.</span>
+                </h2>
+                <p class="max-w-2xl mx-auto text-xl text-gray-400 mb-16">
+                    Currently open to new opportunities and interesting backend challenges.
+                </p>
+                <div class="flex flex-wrap justify-center gap-6">
+                    <a href="mailto:sanchitshigvanofficial@gmail.com"
+                        class="px-12 py-6 bg-blue-600 text-white rounded-full text-xl font-black hover:bg-white hover:text-black transition-all flex items-center gap-4">
+                        EMAIL <i data-lucide="mail" class="w-6 h-6"></i>
+                    </a>
+                    <a href="https://github.com/sanchits5" target="_blank"
+                        class="px-12 py-6 bg-white/10 border border-white/20 text-white rounded-full text-xl font-black hover:bg-blue-600 hover:text-white hover:border-blue-600 transition-all flex items-center gap-4">
+                        GITHUB <i data-lucide="github" class="w-6 h-6"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/sanchit-shigvan-dev" target="_blank"
+                        class="px-12 py-6 bg-white/10 border border-white/20 text-white rounded-full text-xl font-black hover:bg-b hover:text-black transition-all flex items-center gap-4">
+                        LINKEDIN <i data-lucide="linkedin" class="w-6 h-6"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="py-12 px-6 border-t border-white/10">
+            <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+                <div class="text-gray-500 text-sm font-medium">
+                    ©2026 Sanchit Shigvan. All rights reserved.
+                </div>
+                <div class="flex gap-6">
+                    <a href="#" class="text-gray-500 hover:text-white transition-colors"><i data-lucide="github"
+                            class="w-5 h-5"></i></a>
+                    <a href="#" class="text-gray-500 hover:text-white transition-colors"><i data-lucide="linkedin"
+                            class="w-5 h-5"></i></a>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
